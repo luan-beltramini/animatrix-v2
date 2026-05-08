@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANIMATRIX v2 — Catálogo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+JP:wght@300;400;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HERO / HEADER -->
+  <header class="hero">
+    <div class="hero__noise"></div>
+    <div class="hero__glow"></div>
+    <div class="hero__content">
+      <p class="hero__label">catálogo digital</p>
+      <h1 class="hero__title">ANIMATRIX <span class="hero__version">v2</span></h1>
+      <p class="hero__sub">Seu universo anime, curado com precisão</p>
+    </div>
+  </header>
+
+  <!-- CONTROLE DE IDADE -->
+  <section class="age-gate" id="ageGate">
+    <div class="age-gate__card">
+      <span class="age-gate__icon">🎌</span>
+      <h2 class="age-gate__title">Qual é a sua idade?</h2>
+      <p class="age-gate__desc">Alguns conteúdos possuem classificação etária.<br>Informe sua idade para personalizar o catálogo.</p>
+      <div class="age-gate__input-row">
+        <input type="number" id="ageInput" class="age-gate__input" placeholder="Ex: 17" min="1" max="99" />
+        <button id="ageBtn" class="age-gate__btn">Entrar</button>
+      </div>
+      <p class="age-gate__warn" id="ageWarn"></p>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO PRINCIPAL -->
+  <main class="catalog" id="catalog" style="display:none;">
+
+    <!-- BARRA DE FILTROS -->
+    <div class="filters">
+      <div class="filters__left">
+        <span class="filters__label">Olá, <strong id="userAgeDisplay"></strong> anos</span>
+      </div>
+      <div class="filters__right">
+        <button class="filter-btn active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="ação">Ação</button>
+        <button class="filter-btn" data-filter="aventura">Aventura</button>
+        <button class="filter-btn" data-filter="fantasia">Fantasia</button>
+        <button class="filter-btn" data-filter="psicológico">Psicológico</button>
+        <button class="filter-btn" data-filter="shonen">Shonen</button>
+      </div>
+    </div>
+
+    <!-- CONTADOR -->
+    <div class="catalog__meta">
+      <p id="catalogCounter" class="catalog__counter"></p>
+    </div>
+
+    <!-- GRID DE CARDS -->
+    <div class="grid" id="grid"></div>
+
+  </main>
+
+  <!-- MODAL DE DETALHES -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <button class="modal__close" id="modalClose">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>ANIMATRIX v2 — Projeto SENAI · Análise e Desenvolvimento de Sistemas</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
